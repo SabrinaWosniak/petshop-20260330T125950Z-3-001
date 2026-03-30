@@ -1,0 +1,37 @@
+/* --- HEADER --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    padding: 7px;
+}
+
+header ul {
+    display: flex;
+    gap: 20px;
+}
+
+header ul li:last-child button {
+    background-color: rgb(69, 69, 248);
+    padding: 13px;
+    border-radius: 7px;
+}
+header ul li button {
+    background-color: rgb(226, 226, 226);
+    padding: 13px;
+    border-radius: 7px;
+}
+
+/*---MAIN---*/
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.banner h1 {
+    font-size: 4rem;
+    font-weight: bold;  
+}
